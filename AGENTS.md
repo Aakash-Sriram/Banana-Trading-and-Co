@@ -1,5 +1,15 @@
 <!-- BEGIN:nextjs-agent-rules -->
-# This is NOT the Next.js you know
 
-This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` before writing any code. Heed deprecation notices.
+## IMPORTANT
+
+You are never to assume anything that i have not mentioned in my request,i.e you cannot fill the missing gaps of my request on your own , instead you can ask for clarification instead
+
+IF at any point my request contradicts something what i have declared in #Reference files STOP at that point and ask me for clarification and clear the air , dont ASSUME anything.
+
+## Reference 
+
+# R1. 
+Core game fundamental aspects are explained in @Foundation Mechanics.md
+
+
 <!-- END:nextjs-agent-rules -->
