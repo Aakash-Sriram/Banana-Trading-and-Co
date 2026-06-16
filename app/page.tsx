@@ -1,5 +1,5 @@
 import Hero from './_components/home page/Hero'
-import Navbar from './_components/home page/Navbar'
+import {Navbar} from './_components/home page/Navbar'
 export default function Home() {
   return (
     <>
