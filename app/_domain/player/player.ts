@@ -1,3 +1,6 @@
+import { Alliance } from "../alliance/alliance";
+import { Property } from "../property/property";
+import { Result, Transaction, Vault, Coordinate } from "../game";
 export abstract class Player {
     protected _id:string;
     protected name: string;

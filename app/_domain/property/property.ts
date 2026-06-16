@@ -1,3 +1,8 @@
+import { 
+    Coordinate,
+    Vault,
+    Result
+} from "../game";
 export abstract class Property {
     protected _id:string ;
     protected owner: string | null = null;

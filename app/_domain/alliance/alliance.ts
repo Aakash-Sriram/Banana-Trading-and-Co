@@ -1,3 +1,4 @@
+import { Player } from "../player/player";
 export abstract class  Alliance{
     protected _id:string;
     protected allianceName: string;

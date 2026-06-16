@@ -1,3 +1,7 @@
+import { Player } from "./player/player";
+import { Alliance } from "./alliance/alliance";
+import { Property } from "./property/property";
+import { Guard } from "./Roles/roles";
 export abstract class Game {
     protected players: Player[] = [];
     protected alliances: Alliance[] = [];
