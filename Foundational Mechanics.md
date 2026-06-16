@@ -15,3 +15,18 @@ But then again , this is SEASONAL.
 
 ## 2. What can money buy ?
 
+
+```
+
+ 1. Power:
+    
+    -guards
+    -insurance
+    -prestige 
+    -place in season end leaderboard
+    -Hall of fame entries
+    etc
+
+ 2. 
+
+```
