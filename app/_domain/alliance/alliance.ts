@@ -1,15 +1,5 @@
-import { Player } from "../player/player";
-export abstract class  Alliance{
-    protected _id:string;
-    protected allianceName: string;
-    protected allianceMembers: Player[] = [];
-    protected allianceBalance: number = 0;
-    protected allianceProperties: number[] | null = null;
+// Alliance domain logic has been consolidated into types.ts
+// All alliance types are exported from '../types'
+// This file is kept for future alliance-specific domain logic
 
-    constructor(allianceName: string) {
-        this._id = Math.random().toString(36).slice(10, 20);// Generate a random unique ID for the alliance. Size 10 to ensure uniqueness
-        //FOR NOW
-
-        this.allianceName = allianceName;
-    }
-}
+export { type Alliance, type AllianceKickVote } from '../types';
