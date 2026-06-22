@@ -93,7 +93,6 @@ export async function getOrCreatePlayer() {
         .eq('id', newPlayer.id)
         .single();
 
-    revalidatePath('/dashboard');
     return fundedPlayer;
 }
 
