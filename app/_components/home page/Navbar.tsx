@@ -1,14 +1,9 @@
 "use client";
 
 import Link from "next/link";
-import { Menu } from "lucide-react";
 import Image from "next/image";
 import { Button } from "@/components/ui/button";
-import {
-  Sheet,
-  SheetContent,
-  SheetTrigger,
-} from "@/components/ui/sheet";
+import { UserButton, useAuth } from "@clerk/nextjs";
 
 const navItems = [
   { label: "Markets", href: "/markets" },
@@ -18,6 +13,8 @@ const navItems = [
 ];
 
 export function Navbar() {
+  const { isSignedIn } = useAuth();
+
   return (
     <header className="sticky top-0 z-50 border-b border-[var(--border)] bg-[rgba(10,15,13,0.8)] backdrop-blur-xl">
   <div className="container-custom flex h-16 items-center justify-between">
@@ -61,26 +58,56 @@ export function Navbar() {
       </nav>
 
       <div className="flex items-center gap-3">
-        <Button
-          variant="ghost"
-          className="
-            text-[var(--muted)]
-            hover:text-[var(--foreground)]
-          "
-        >
-          Sign In
-        </Button>
+        {!isSignedIn ? (
+          <>
+            <Link href="/sign-in">
+              <Button
+                variant="ghost"
+                className="
+                  text-[var(--muted)]
+                  hover:text-[var(--foreground)]
+                "
+              >
+                Sign In
+              </Button>
+            </Link>
 
-        <Button
-          className="
-            bg-[var(--primary)]
-            text-black
-            hover:bg-[var(--primary-hover)]
-            shadow-[0_0_20px_rgba(46,204,113,0.15)]
-          "
-        >
-          Enter Market
-        </Button>
+            <Link href="/sign-up">
+              <Button
+                className="
+                  bg-[var(--primary)]
+                  text-black
+                  hover:bg-[var(--primary-hover)]
+                  shadow-[0_0_20px_rgba(46,204,113,0.15)]
+                "
+              >
+                Enter Market
+              </Button>
+            </Link>
+          </>
+        ) : (
+          <>
+            <Link href="/dashboard">
+              <Button
+                className="
+                  bg-[var(--primary)]
+                  text-black
+                  hover:bg-[var(--primary-hover)]
+                  shadow-[0_0_20px_rgba(46,204,113,0.15)]
+                "
+              >
+                Dashboard
+              </Button>
+            </Link>
+            <UserButton
+              appearance={{
+                elements: {
+                  avatarBox: "w-8 h-8",
+                },
+              }}
+            />
+          </>
+        )}
       </div>
 
     </div>
